@@ -42,7 +42,7 @@ I build practical AI that people can actually run: **local, private document ass
 
 ## 🎬 UnFogIt — science explained simply
 
-I run **UnFogIt**, a one-person content project that turns research papers and science news into short, plain-language explainers: **YouTube Shorts, Instagram Reels and Substack notes.** Read it on **[Substack](https://unfogit.substack.com)**. Behind it is a daily production pipeline (script → stills → video → captions → publishing) that I built and run myself, which is where many of my automation ideas get tested for real.
+I run **UnFogIt**, a one-person content project that turns research papers and science news into short, plain-language explainers: **YouTube Shorts, Instagram Reels and Substack notes.** Find it on **[YouTube](https://youtube.com/@unfogit)** and **[Substack](https://unfogit.substack.com)**. Behind it is a daily production pipeline (script → stills → video → captions → publishing) that I built and run myself, which is where many of my automation ideas get tested for real.
 
 ---
 
